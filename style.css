@@ -1,0 +1,444 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #222;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px;
+}
+
+nav ul li a {
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+nav ul li a.active, nav ul li a:hover {
+  background: #ff6600;
+  border-radius: 5px;
+}
+
+header {
+  height: 100vh;
+  background: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 60px;
+}
+
+section {
+  padding: 60px 20px;
+  min-height: 100vh;
+}
+
+#about {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#about img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+#skills ul {
+  list-style: none;
+  text-align: center;
+  font-size: 18px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+.wrap-section {
+  text-align: center;
+  background-color: #fafafa;
+}
+header h1{
+    color:beige;
+    font-family: 'Cinzel',serif;
+    
+}
+header p{
+    color: beige;
+    font-family: 'PlayFair Display',serif;
+}
+#bookings form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+#bookings input, #bookings textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#bookings button {
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.frame-preview {
+  text-align: center;
+}
+
+.frame-preview img {
+  width: 200px;
+  border: 2px solid #ddd;
+  margin-bottom: 10px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.social-icons img {
+  width: 30px;
+  margin: 10px;
+  filter: brightness(0) invert(1);
+}
+.skills-section {
+  background-color: #f8f8f8;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+
+ .skills-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 800px;
+  margin:0 auto;
+  justify-content: center;
+  align-items: center;
+}
+.skills h2{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+  
+#home h1{
+  color:rgb(132, 82, 90);
+}
+
+#home p{
+  color:rgb(221, 163, 173);
+}
+
+.skill-card {
+  width: 250px;
+  height: 250px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.skill-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.skill-card p {
+  margin: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup img {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.popup span {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+#home{
+     background-color: #fff3e8;
+    padding:0%;
+    display: flex;
+}
+
+#about{
+     background-color: #f3dbd4;
+}
+
+#gallery{
+    background-color: #f3f5f6;
+}
+#bookings{
+    background-color: #eff3fb;
+}
+.wrap-section{
+    background-color: #eee2c4;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.05);
+}
+.wrap-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.wrap-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.gift-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.gift-buttons button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.yes-btn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.no-btn {
+  background-color: #f44336;
+  color: white;
+}
+.price {
+  margin-top: 8px;
+  font-weight: bold;
+  color: #333;
+  font-size: 1.1rem;
+}
+#contact{
+    background-color: #d6f5e3;
+}
+.skills-section{
+      background-color: #fbead3;}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fefefe;
+}
+
+#caption {
+  font-family: 'Raleway', serif; /* Change to any font you like */
+  font-size: 1rem; /* Adjust text size */
+  line-height: 1.6; /* Adds nice spacing between lines */
+}
+section {
+  padding: 60px 20px;
+  text-align: center;
+    background-color: #f8f1e7;
+}
+.gift-buttons {
+  margin-top: 15px;
+}
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.about-caption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #555;
+}
+
+.gift-buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.gift-buttons .yes-btn {
+  background-color: #4caf50; /* Green */
+  color: white;
+}
+
+.gift-buttons .no-btn {
+  background-color: #f44336; /* Red */
+  color: white;
+}
+
+.gift-buttons button:hover {
+  transform: scale(1.05);
+}
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.skill-card {
+    width:300px;
+   
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 250px; /* You can change this height as per your preference */
+  object-fit: cover; /* Ensures images are cropped, not squished */
+  border-radius: 8px; /* Optional: gives rounded corners */
+}
+.skill-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.skill-title {
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+section{
+    text-align: center;
+}
+/* ✅ Mobile responsive: 1 skill per row on small screens */
+@media (max-width: 600px) {
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+  .skill-card {
+    width:100%;
+  }
+}
+
+
